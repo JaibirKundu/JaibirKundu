@@ -1,17 +1,14 @@
 <div align="center">
 
-  <h1>Hi 👋, I'm Jaibir Kundu</h1>
-  <h3>AI Innovator • Cybersecurity & AgriTech Builder • Full-Automation Architect</h3>
+# Hi 👋, I'm Jaibir Kundu
+### AI Innovator • Cybersecurity & AgriTech Builder • Automation Architect
 
-  <p>
-    <img src="https://shields.io" alt="AI Systems" />
-    <img src="https://shields.io" alt="AgriTech" />
-    <img src="https://shields.io" alt="Automated" />
-  </p>
-
-  <p>
-    <img src="https://komarev.com" alt="Profile Views" />
-  </p>
+<p>
+  <kbd> 🛡️ CyberKavach-AI </kbd> &nbsp;
+  <kbd> 🧠 GyanVeda-KALKI-AI </kbd> &nbsp;
+  <kbd> 🌾 Krishi-Brahmastra-AI </kbd> &nbsp;
+  <kbd> ⚡ 100% Automated </kbd>
+</p>
 
 </div>
 
@@ -19,27 +16,25 @@
 
 ### 🚀 Flagship AI Ecosystem
 
-| Project | Domain | Description | Status |
-| :--- | :--- | :--- | :--- |
-| 🛡️ **[CyberKavach-AI](https://github.com)** | Cybersecurity | AI-Powered Threat Detection & Automated Defense System | ![Active](https://shields.io) |
-| 🧠 **[GyanVeda-KALKI-AI](https://github.com)** | Artificial Intelligence | Next-Generation Knowledge & Intelligent AI Assistant | ![Active](https://shields.io) |
-| 🌾 **[Krishi-Brahmastra-AI](https://github.com)** | AgriTech | Smart AI Solution & Automation for Modern Agriculture | ![Active](https://shields.io) |
+* 🛡️ **[CyberKavach-AI](https://github.com)** — `Cybersecurity` `🟢 Active`  
+  *AI-Powered Threat Detection & Automated Defense System.*
+
+* 🧠 **[GyanVeda-KALKI-AI](https://github.com)** — `Artificial Intelligence` `🟢 Active`  
+  *Next-Generation Knowledge & Intelligent AI Assistant.*
+
+* 🌾 **[Krishi-Brahmastra-AI](https://github.com)** — `AgriTech` `🟢 Active`  
+  *Smart AI Solution & Automation for Modern Agriculture.*
 
 ---
 
 ### 🛠️ Core Tech & Automation Stack
 
-<p align="left">
-  <img src="https://shields.io" alt="Python" />
-  <img src="https://shields.io" alt="AI" />
-  <img src="https://shields.io" alt="Security" />
-  <img src="https://shields.io" alt="GitHub Actions" />
-  <img src="https://shields.io" alt="Linux" />
-</p>
+> **Languages & AI:** <kbd>Python</kbd> <kbd>Artificial Intelligence</kbd> <kbd>Machine Learning</kbd> <kbd>Shell Scripting</kbd>  
+> **Security & Cloud:** <kbd>Cybersecurity</kbd> <kbd>Threat Intelligence</kbd> <kbd>Linux</kbd> <kbd>GitHub Actions (CI/CD)</kbd>
 
 ---
 
-### 🐍 Auto-Generated Contribution Graph (Updates Daily)
+### 🐍 Daily Auto-Generated Contribution Snake
 
 <div align="center">
   <img src="https://githubusercontent.com" alt="Contribution Snake" />
@@ -48,5 +43,5 @@
 ---
 
 <div align="center">
-  <sub>⚡ Fully Automated Profile • Powered by GitHub Actions</sub>
+  <sub>⚡ Fully Automated GitHub Profile • Updates Automatically Every 24 Hours</sub>
 </div>
