@@ -1,16 +1,28 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Jaibir Kundu</h1>
+<h3 align="center">AI & Cybersecurity Enthusiast | Building Automated Systems</h3>
 
-<!--
-**JaibirKundu/JaibirKundu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://herokuapp.com" alt="Typing SVG" />
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Featured & Latest Projects
+- 🛡️ **[CyberKavach-AI](https://github.com)** - AI-Powered Cybersecurity & Threat Protection System
+
+---
+
+### 📊 Live GitHub Stats (Auto-Updated)
+<p align="center">
+  <img src="https://vercel.app" alt="GitHub Stats" />
+  <img src="https://herokuapp.com" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://vercel.app" alt="Top Languages" />
+</p>
+
+---
+
+### 🐍 Daily Auto-Generated Contribution Snake
+![Snake animation](https://github.com)
